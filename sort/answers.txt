@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: sort1 performs slowly on random lists but performs switfly on sorted lists.with a value of omega n it should perform accordingly.
+
+sort2 uses: merge sort
+
+How do you know?: merge sort performs the fastest on random lists.with a value of omega(n log n) this is the characteristic of merge sort.
+
+sort3 uses: selection sort
+
+How do you know?:with a value of omega (n ^ 2). selection sort runs faster on random lists than bubble but slower than merge and is characteristic of selection sort
